@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Jithisha K V · Full-Stack Developer</title>
+<meta name="description" content="Jithisha K V — full-stack developer from Kerala. Explore projects built with Python, Django, React and Flutter, experience, and contact details.">
+<meta name="author" content="Jithisha K V">
+<meta name="theme-color" content="#1e3a8a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jithisha K V · Full-Stack Developer">
+<meta property="og:description" content="Explore my full-stack projects, experience and skills. Open to web development opportunities.">
 <style>
 :root{--bg:#f8fafc;--surface:#ffffff;--text:#0f172a;--muted:#475569;--line:#e2e8f0;--a:#1e3a8a;--b:#1e3a8a;--c:#1e3a8a;--grad:linear-gradient(135deg,#1e3a8a,#1e40af);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1220;--surface:#111a2e;--text:#e8edf7;--muted:#94a3b8;--line:#1f2b45;--a:#8fb0ff;--b:#8fb0ff;--c:#8fb0ff;--grad:linear-gradient(135deg,#4f84f0,#3b6fe0)}}
@@ -44,24 +50,47 @@ h2{font-size:clamp(30px,5vw,46px);letter-spacing:-.03em;line-height:1.1;margin:8
 .mini{display:flex;flex-direction:column;gap:12px}.mini div{padding:14px 16px;border-radius:14px;background:var(--bg);border:1px solid var(--line);font-size:14px;color:var(--muted)}.mini b{color:var(--text)}
 .tl{display:grid;gap:14px}.row{display:grid;grid-template-columns:150px 1fr;gap:22px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px}
 .row .d{font-size:13px;color:var(--muted)}.row h3{margin:0 0 6px;font-size:18px}.row ul{margin:0;padding-left:18px;color:var(--muted)}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.skills .cell h4{margin:0 0 12px;font-size:14px;color:var(--a);letter-spacing:.06em;text-transform:uppercase}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.skills .cell h3{margin:0 0 12px;font-size:14px;color:var(--a);letter-spacing:.06em;text-transform:uppercase}
 .cta{text-align:center;background:var(--grad);color:#fff;border-radius:30px;padding:56px 24px;box-shadow:0 20px 48px rgba(15,23,42,.2)}.cta h2{margin:0 0 10px}.cta p{opacity:.9;margin:0 0 26px}
 .cta .btn{background:#fff;color:#14122b;border:0}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:34px 0 44px}
-.rv{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}.rv.on{opacity:1;transform:none}
+/* Content remains visible with JavaScript disabled or unavailable. */
+@keyframes reveal{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.rv.on{animation:reveal .7s ease both}
+:focus-visible{outline:3px solid var(--a);outline-offset:5px}
+.skip-link{position:fixed;left:16px;top:-100px;z-index:20;padding:10px 16px;background:var(--surface);color:var(--text);border:2px solid var(--a);border-radius:8px}
+.skip-link:focus{top:12px}
+.brand{font-weight:700;text-decoration:none;color:var(--a)}
+nav{width:calc(100% - 24px);flex-wrap:wrap}
+nav .hire,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px}
+.proj>*,.row>*,.cell{min-width:0}
+.cta .btn{max-width:100%;overflow-wrap:anywhere;display:inline-block}
+.marq:hover .track{animation-play-state:paused}
+@media(max-width:480px){
+ .w{padding:0 16px}.hero{padding:60px 0 36px}.lead{font-size:17px}
+ section{padding:44px 0}.cell{padding:16px}.cell b{font-size:30px}
+ nav{border-radius:20px;justify-content:center;padding:10px 12px;gap:8px 14px}
+ nav .brand{margin-right:auto}nav span{order:3;flex-basis:100%;display:flex;justify-content:center}
+ nav span a{display:inline-flex!important;align-items:center;min-height:44px;margin:0 12px}
+ .ticket{grid-template-columns:minmax(0,1fr) auto}.tm{padding:18px 14px}
+ .stub{padding:16px 10px}.bars{width:32px}.route{font-size:27px;gap:10px}
+ .meta{gap:12px}.cta{padding:36px 16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv.on{animation:none}.btn,.proj{transition:none}}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.track{animation:none}}
 @media (max-width:780px){.bento{grid-template-columns:repeat(2,1fr)}.proj{grid-template-columns:1fr;padding:22px}.row{grid-template-columns:1fr;gap:6px}nav span a:not(.k){display:none}.ticket{transform:none}.route{font-size:32px}}
 </style>
 </head>
 <body>
-<nav><b>Jithisha K V</b><span><a href="#work">Work</a><a href="#path">Path</a><a href="#skills">Skills</a></span><a class="hire" href="#contact">Hire me</a></nav>
-<div class="w">
-<header class="hero">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<nav aria-label="Main navigation"><a class="brand" href="#home">Jithisha K V</a><span><a href="#work">Work</a><a href="#path">Path</a><a href="#skills">Skills</a></span><a class="hire" href="#contact">Hire me</a></nav>
+<main class="w" id="main-content">
+<header class="hero" id="home">
 <span class="pill"><i></i>Available for full-stack &amp; web roles</span>
 <h1>Hi, I’m <em>Jithisha</em>.<br>I build the whole stack.</h1>
 <p class="lead">Full-stack developer from Kerala. I turn ideas into working products with Django, React and Flutter, from the database to the screen.</p>
-<div class="btns"><a class="btn p" href="#work">View my work</a><a class="btn" href="https://github.com/JITHISHA-25" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://linkedin.com/in/Jithisha-k-v" target="_blank" rel="noopener">LinkedIn</a></div>
-<div class="marq"><div class="track"><span>Python</span><span>Django REST</span><span>React</span><span>Flutter</span><span>JavaScript</span><span>PHP</span><span>MySQL</span><span>Git</span><span>Docker basics</span><span>Python</span><span>Django REST</span><span>React</span><span>Flutter</span><span>JavaScript</span><span>PHP</span><span>MySQL</span><span>Git</span><span>Docker basics</span></div></div>
+<div class="btns"><a class="btn p" href="#work">View my work</a><a class="btn" href="https://github.com/JITHISHA-25" target="_blank" rel="noopener noreferrer">GitHub</a><a class="btn" href="https://linkedin.com/in/Jithisha-k-v" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+<div class="marq" aria-hidden="true"><div class="track"><span>Python</span><span>Django REST</span><span>React</span><span>Flutter</span><span>JavaScript</span><span>PHP</span><span>MySQL</span><span>Git</span><span>Docker basics</span><span>Python</span><span>Django REST</span><span>React</span><span>Flutter</span><span>JavaScript</span><span>PHP</span><span>MySQL</span><span>Git</span><span>Docker basics</span></div></div>
 </header>
 
 <div class="bento rv">
@@ -71,35 +100,50 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:34px 0 44px}
 <div class="cell"><b>B.Tech</b><span>Computer Science, 2026</span></div>
 </div>
 
-<section id="work">
-<div class="eyebrow rv">Selected work</div><h2 class="rv">Projects I’m proud of</h2>
+<section id="work" aria-labelledby="work-title">
+<div class="eyebrow rv">Selected work</div><h2 class="rv" id="work-title">Projects I’m proud of</h2>
 
 <article class="proj rv">
 <div><div class="num">01</div><h3>AirBooking</h3>
 <p>A flight booking application: search a route, pick a flight and reserve a seat in one smooth flow.</p>
 <div class="chips"><span>Full-stack</span><span>Booking flow</span><span>Live</span></div>
-<a class="lnk" style="margin-right:22px" href="https://airbooking-web.onrender.com/" target="_blank" rel="noopener">Live demo ↗</a><a class="lnk" href="https://github.com/JITHISHA-25/AirBooking" target="_blank" rel="noopener">Source code →</a></div>
+<a class="lnk" style="margin-right:22px" href="https://airbooking-web.onrender.com/" target="_blank" rel="noopener noreferrer">Live demo ↗</a><a class="lnk" href="https://github.com/JITHISHA-25/AirBooking" target="_blank" rel="noopener noreferrer">Source code →</a></div>
 <div class="ticket" aria-hidden="true"><div class="tm"><small>Boarding pass · AirBooking</small><div class="route">CCJ <i>✈</i> COK</div><div class="meta"><div><small>Passenger</small><b>Jithisha K V</b></div><div><small>Class</small><b>Economy</b></div></div></div><div class="stub"><div class="bars"></div><small>JK-001</small></div></div>
 </article>
 
+<article class="proj rv" aria-labelledby="chatbot-title">
+<div>
+<div class="num">02</div>
+<h3 id="chatbot-title">AI Multimedia Chatbot</h3>
+<p>An AI assistant for exploring uploaded PDFs, audio and video. It extracts PDF text, transcribes media with Whisper, and uses a Groq-hosted language model to answer questions from the uploaded content, with file references and timestamps when relevant.</p>
+<div class="chips"><span>React</span><span>Python</span><span>FastAPI</span><span>Whisper</span><span>Groq API</span><span>PyMuPDF</span></div>
+<a class="lnk" href="https://github.com/JITHISHA-25/AI-Multimedia_Chatbot" target="_blank" rel="noopener noreferrer">View source code on GitHub ↗</a>
+</div>
+<div class="mini">
+<div><b>PDF understanding</b><br>Extract text from documents for questions and answers.</div>
+<div><b>Audio &amp; video transcription</b><br>Convert speech into text with timestamped segments.</div>
+<div><b>Ask across uploaded files</b><br>Provide file content to the language model for contextual answers.</div>
+</div>
+</article>
+
 <article class="proj rv">
-<div><div class="num">02</div><h3>Travio</h3>
+<div><div class="num">03</div><h3>Travio</h3>
 <p>Final-year project, team of 4. A cross-platform travel guide with a Gemini-powered trip-planning chatbot, recommendations, live weather, Google Maps and Razorpay bookings. All 20 functional tests passed; launches in under 2 seconds.</p>
 <div class="chips"><span>Flutter</span><span>Dart</span><span>Django REST</span><span>MySQL</span><span>Gemini API</span><span>Razorpay</span></div></div>
 <div class="mini"><div><b>AI chatbot</b> plans your trip</div><div><b>Live weather</b> via Open-Meteo</div><div><b>Payments</b> hotel &amp; agency bookings</div></div>
 </article>
 
 <article class="proj rv">
-<div><div class="num">03</div><h3>Employee Management System</h3>
+<div><div class="num">04</div><h3>Employee Management System</h3>
 <p>Role-based access for Manager, Supervisor and Employee, with attendance tracking, task assignment and performance monitoring on a responsive UI.</p>
 <div class="chips"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div>
-<a class="lnk" href="https://github.com/JITHISHA-25/employee-management-system" target="_blank" rel="noopener">View on GitHub →</a></div>
+<a class="lnk" href="https://github.com/JITHISHA-25/employee-management-system" target="_blank" rel="noopener noreferrer">View on GitHub →</a></div>
 <div class="mini"><div><b>Manager</b> oversees everything</div><div><b>Supervisor</b> assigns tasks</div><div><b>Employee</b> tracks attendance</div></div>
 </article>
 </section>
 
-<section id="path">
-<div class="eyebrow rv">Experience</div><h2 class="rv">Where I’ve worked</h2>
+<section id="path" aria-labelledby="path-title">
+<div class="eyebrow rv">Experience</div><h2 class="rv" id="path-title">Where I’ve worked</h2>
 <div class="tl">
 <div class="row rv"><div class="d">Jun – Jul 2026<br>Remote</div><div><h3>AI &amp; Web Development Intern · InAmigos Foundation</h3><ul><li>Shipped 3 production-ready websites: Time Capsule, personal portfolio and an NGO site.</li><li>Audited each on UI/UX, performance, responsiveness, accessibility and SEO.</li><li>Worked through the full Git/GitHub cycle: build, test, debug, deliver.</li></ul></div></div>
 <div class="row rv"><div class="d">Jun – Jul 2024</div><div><h3>Python Programming Intern · Revertech IT Solutions</h3><ul><li>7-day internship on Python fundamentals.</li></ul></div></div>
@@ -107,26 +151,41 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:34px 0 44px}
 </div>
 </section>
 
-<section id="skills">
-<div class="eyebrow rv">Toolkit</div><h2 class="rv">What I work with</h2>
+<section id="skills" aria-labelledby="skills-title">
+<div class="eyebrow rv">Toolkit</div><h2 class="rv" id="skills-title">What I work with</h2>
 <div class="skills rv">
-<div class="cell"><h4>Languages</h4><div class="chips"><span>Python</span><span>JavaScript</span><span>Dart</span><span>C</span></div></div>
-<div class="cell"><h4>Frontend</h4><div class="chips"><span>React (Vite)</span><span>HTML</span><span>CSS</span><span>Bootstrap</span><span>Flutter</span></div></div>
-<div class="cell"><h4>Backend</h4><div class="chips"><span>Django</span><span>Django REST</span><span>PHP</span><span>REST APIs</span></div></div>
-<div class="cell"><h4>Data &amp; Tools</h4><div class="chips"><span>MySQL</span><span>SQLite</span><span>Git</span><span>GitHub</span><span>Docker</span></div></div>
-<div class="cell"><h4>Core CS</h4><div class="chips"><span>OOP</span><span>DSA</span><span>DBMS</span><span>OS</span><span>Networks</span></div></div>
-<div class="cell"><h4>Certified</h4><div class="chips"><span>Docker Fundamentals</span><span>Generative AI</span><span>GitHub Copilot</span><span>TCS iON</span></div></div>
+<div class="cell"><h3>Languages</h3><div class="chips"><span>Python</span><span>JavaScript</span><span>Dart</span><span>C</span></div></div>
+<div class="cell"><h3>Frontend</h3><div class="chips"><span>React (Vite)</span><span>HTML</span><span>CSS</span><span>Bootstrap</span><span>Flutter</span></div></div>
+<div class="cell"><h3>Backend</h3><div class="chips"><span>Django</span><span>Django REST</span><span>FastAPI</span><span>PHP</span><span>REST APIs</span></div></div>
+<div class="cell"><h3>Data &amp; Tools</h3><div class="chips"><span>MySQL</span><span>SQLite</span><span>Git</span><span>GitHub</span><span>Docker</span><span>Whisper</span><span>Groq API</span></div></div>
+<div class="cell"><h3>Core CS</h3><div class="chips"><span>OOP</span><span>DSA</span><span>DBMS</span><span>OS</span><span>Networks</span></div></div>
+<div class="cell"><h3>Certified</h3><div class="chips"><span>Docker Fundamentals</span><span>Generative AI</span><span>GitHub Copilot</span><span>TCS iON</span></div></div>
 </div>
 </section>
 
-<section id="contact">
-<div class="cta rv"><h2>Let’s build something together</h2><p>I’m looking for my first full-stack role. My inbox is open.</p><a class="btn" href="mailto:jithishakv47@gmail.com">jithishakv47@gmail.com</a></div>
+<section id="contact" aria-labelledby="contact-title">
+<div class="cta rv"><h2 id="contact-title">Let’s build something together</h2><p>I’m looking for my first full-stack role. My inbox is open.</p><a class="btn" href="mailto:jithishakv47@gmail.com">jithishakv47@gmail.com</a></div>
 </section>
+</main>
 <footer>© Jithisha K V · Kannur, Kerala</footer>
-</div>
 <script>
-var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.1});
-document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+// Optional animations: unsupported browsers still display every section.
+(function () {
+  "use strict";
+  var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!("IntersectionObserver" in window) || reducedMotion) return;
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("on");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll(".rv").forEach(function (element) {
+    observer.observe(element);
+  });
+}());
 </script>
 </body>
 </html>
